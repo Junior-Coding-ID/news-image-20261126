@@ -1,8 +1,10 @@
 # News-image-20261126 v2 — The Global Brief
 
-![Reward](https://make.fun/badge/news-image-20261126/Junior-Coding-ID/news-image-20261126/reward.svg)
-![Bounty](https://make.fun/badge/news-image-20261126.svg)
-![Rank](https://make.fun/badge/news-image-20261126/Junior-Coding-ID/news-image-20261126/rank.svg)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/Junior-Coding-ID/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/Junior-Coding-ID/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+
+Entry for the [news-image-20261126](https://make.fun/bounty/news-image-20261126) bounty on make.fun: a program that writes one image summing up the world's news of Thursday 26 November 2026 to `/output/entry.png`.
 
 One-image front page summing up the world news of Thursday, 26 November 2026.
 
